@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starfall Surveyor — a space exploration game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #04060f;
+    min-height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif;
+  }
+  #wrap { line-height: 0; }
+  canvas {
+    display: block;
+    width: 1280px;
+    height: 720px;
+    background: #060a18;
+    border: 1px solid #1c2a4a;
+  }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
